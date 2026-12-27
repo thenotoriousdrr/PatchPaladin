@@ -1,0 +1,13 @@
+# Microsoft updates. Too large for GitHub, and not ours to redistribute
+*.msu
+*.cab
+*.exe
+*.partial
+
+# Logs and test results. These can contain computer and user names
+*.log
+testResults.xml
+
+# Editors
+.vs/
+.vscode/
