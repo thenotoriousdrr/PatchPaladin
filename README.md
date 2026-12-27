@@ -6,16 +6,17 @@ Patch Paladin finds and downloads **x64 Windows 10, Windows 11 and Windows Serve
 
 Office is out of scope (MSP-based Office updates cannot be applied offline to a WIM).
 
-> **Status:** version 0.1.0 has not been published to the PowerShell Gallery yet.
-
 ## Install
 
-Patch Paladin needs Windows PowerShell 5.1. Until it is on the Gallery, download or clone this
-repository and import the module from there:
+Patch Paladin needs Windows PowerShell 5.1. Install it from the
+[PowerShell Gallery](https://www.powershellgallery.com/packages/PatchPaladin):
 
 ```powershell
-Import-Module .\PatchPaladin\PatchPaladin.psd1
+Install-Module PatchPaladin
 ```
+
+Without administrator rights, add `-Scope CurrentUser`. For WIM Witch, install it from PowerShell
+running as administrator, so that it is available to the account that runs WIM Witch.
 
 ## Why
 

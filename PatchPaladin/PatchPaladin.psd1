@@ -1,6 +1,6 @@
 @{
     RootModule        = 'PatchPaladin.psm1'
-    ModuleVersion     = '0.1.0'
+    ModuleVersion     = '1.0.0'
     GUID              = '3d6f0c7e-6a51-4b8e-9a7f-2f1c5b8e9d42'
     Author            = 'Donna Ryan'
     CompanyName       = '@TheNotoriousDRR'
@@ -23,7 +23,7 @@
             LicenseUri   = 'https://github.com/thenotoriousdrr/PatchPaladin/blob/main/LICENSE'
             ProjectUri   = 'https://github.com/thenotoriousdrr/PatchPaladin'
             ReleaseNotes = 'https://github.com/thenotoriousdrr/PatchPaladin/blob/main/CHANGELOG.md'
-            Tags         = @('WIM', 'OfflineServicing', 'WindowsUpdate', 'UpdateCatalog', 'DISM', 'WIMWitch')
+            Tags         = @('WIM', 'OfflineServicing', 'WindowsUpdate', 'UpdateCatalog', 'DISM', 'WIMWitch', 'Windows', 'PSEdition_Desktop')
         }
     }
 }
